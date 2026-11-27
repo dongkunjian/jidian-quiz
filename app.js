@@ -1,7 +1,7 @@
 /* 一建机电刷题系统 —— 核心逻辑（纯前端，无依赖） */
 
 // ===== 题库注册表 =====
-const BANK = { "S1_1": window.S1_1, "S1_2": window.S1_2 };
+const BANK = { "S1_1": window.S1_1, "S1_2": window.S1_2, "S2_1": window.S2_1, "S2_2": window.S2_2, "S2_3": window.S2_3 };
 const STARS = window.STARS || {}; // 星级映射(star/hot/zyears)，由 stars.js 提供
 const MASTER_STREAK = 3; // 连续答对多少次判定为"烂熟"
 

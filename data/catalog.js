@@ -9,9 +9,9 @@ window.CATALOG = {
           { id: "1.2", name: "机电工程常用设备", page: "印刷12-22", data: "S1_2", state: "doing" }
         ]},
         { no: 2, name: "第 2 章 机电工程专业技术", sections: [
-          { id: "2.1", name: "工程测量技术", page: "印刷23", data: null, state: "todo" },
-          { id: "2.2", name: "起重技术", page: "印刷30", data: null, state: "todo" },
-          { id: "2.3", name: "焊接技术", page: "印刷44", data: null, state: "todo" }
+          { id: "2.1", name: "工程测量技术", page: "印刷23", data: "S2_1", state: "doing" },
+          { id: "2.2", name: "起重技术", page: "印刷30", data: "S2_2", state: "doing" },
+          { id: "2.3", name: "焊接技术", page: "印刷44", data: "S2_3", state: "doing" }
         ]},
         { no: 3, name: "第 3 章 建筑机电工程施工技术", sections: [
           { id: "3.1", name: "建筑给水排水与供暖工程施工技术", page: "印刷57", data: null, state: "todo" },
